@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f4f1eb">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>세계의 마지막 기억 · RAFLIPPI GAME</title>
+<link rel="canonical" href="https://raflippi.github.io/raflippi-game/">
+<meta name="description" content="《세계의 마지막 기억》은 존재들이 스스로 살아가고, 문명을 이루며, 시간이 흐르면서 달라지는 세계를 그리는 개발 중인 세계 시뮬레이션입니다.">
+<meta property="og:title" content="세계의 마지막 기억 · RAFLIPPI GAME">
+<meta property="og:url" content="https://raflippi.github.io/raflippi-game/">
+<meta property="og:description" content="존재들이 스스로 살아가고, 문명을 이루며, 시간이 흐르면서 달라지는 세계. 개발 중인 세계 시뮬레이션입니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 24L16 17L30 24L16 31Z' fill='%235c5448'/%3E%3Cpath d='M2 17L16 10L30 17L16 24Z' fill='%23b8a484'/%3E%3Cpath d='M2 10L16 3L30 10L16 17Z' fill='%23eeeae0' stroke='%23181817' stroke-width='1'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/noto-serif-kr-korean-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="game.css">
+<script>
+(function(){
+  try{
+    var p = new URLSearchParams(location.search);
+    if (p.get('from') !== 'office') return;
+    var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    p.delete('from');
+    var q = p.toString();
+    if (history.replaceState) history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+    if (rm) return;
+    document.documentElement.className += ' is-arriving';
+    var c = document.createElement('div');
+    c.id = 'game-entry-curtain';
+    c.className = 'game-entry-curtain';
+    c.setAttribute('aria-hidden', 'true');
+    for (var i = 0; i < 6; i++) {
+      var b = document.createElement('span');
+      b.className = 'game-entry-band';
+      b.style.setProperty('--i', String(i));
+      c.appendChild(b);
+    }
+    var mount = function(){
+      document.body.appendChild(c);
+      setTimeout(function(){
+        c.classList.add('is-parting');
+        document.documentElement.classList.remove('is-arriving');
+        setTimeout(function(){ if (c.parentNode) c.parentNode.removeChild(c); }, 1500);
+      }, 260);
+    };
+    if (document.body) mount();
+    else document.addEventListener('DOMContentLoaded', mount, { once: true });
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#content">본문으로 건너뛰기</a>
+<div class="axes" aria-hidden="true"><div class="frame"><div class="g6 axes-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+
+<header class="site-header">
+  <div class="frame">
+    <p class="site-mark"><a href="https://raflippi.github.io/">Raflippi</a><span class="site-channel">GAME</span></p>
+    <nav class="corridor" aria-label="이 페이지의 자리">
+      <a href="#world"><span class="no">01</span><span class="nm">세계</span></a>
+      <a href="#ideas"><span class="no">02</span><span class="nm">생각</span></a>
+      <a href="#log"><span class="no">03</span><span class="nm">개발 기록</span></a>
+      <a href="#team"><span class="no">04</span><span class="nm nm-long">함께 만드는 사람들</span><span class="nm nm-short">사람들</span></a>
+      <a class="back-office" href="https://raflippi.github.io/%EC%82%AC%EB%AC%B4%EC%86%8C/"><span class="no">←</span><span class="nm">사무소</span></a>
+    </nav>
+    <div class="lv lv-datum" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+</header>
+
+<main id="content">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="frame">
+      <div class="g6">
+        <p class="rail-note"><span>RAFLIPPI</span><span>GAME</span></p>
+        <div class="hero-body">
+          <p class="status"><span class="status-mark" aria-hidden="true"></span>개발 중 · IN DEVELOPMENT</p>
+          <h1 id="hero-h">《세계의 마지막 기억》</h1>
+          <p class="hero-lead">존재들이 스스로 살아가고, 적응하고, 문명을 이루며, 시간이 흐르면서 달라지는 세계를 그리는 세계 시뮬레이션입니다.</p>
+          <p class="hero-quote">언젠가 내가 지은 집을 내가 발굴한다.</p>
+        </div>
+      </div>
+      <div class="hero-emblem" aria-hidden="true"><img src="emblem.webp" alt="" width="2400" height="300"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="world" aria-labelledby="world-h">
+    <div class="frame">
+      <div class="lv" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="g6 sec-grid">
+        <h2 id="world-h" class="sec-h"><span class="no">01</span>세계</h2>
+        <div class="sec-body prose">
+          <p>《세계의 마지막 기억》은 단순한 게임을 넘어, 그 안의 존재들이 살아가는 세계 자체를 목표로 합니다. 플레이어는 큰 목적을 좇기보다 한 존재로 태어나 그 존재의 하루와 계절, 거처와 이웃을 조용히 살아 봅니다.</p>
+          <p>한 삶이 끝나도 세계는 지워지지 않습니다. 앞선 삶이 남긴 것은 다음 삶의 땅이 되고, 다음 삶은 미래일 수도, 과거일 수도, 같은 시대의 다른 존재일 수도 있습니다. 플레이어는 여러 삶 사이의 시간 관계를 스스로 알아차리고 엮어 갑니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ideas" aria-labelledby="ideas-h">
+    <div class="frame">
+      <div class="lv" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="g6 sec-grid">
+        <h2 id="ideas-h" class="sec-h"><span class="no">02</span>생각</h2>
+        <ol class="sec-body ideas">
+          <li class="idea">
+            <p class="idea-no">01</p>
+            <h3>존재는 스스로 살아갑니다</h3>
+            <p>세계의 존재들은 정해진 각본을 따르지 않고 저마다의 필요와 경험에 따라 움직입니다. 살아가며 겪은 일에서 삶의 기술을 스스로 익히고, 이웃에게 전하기도 합니다.</p>
+          </li>
+          <li class="idea">
+            <p class="idea-no">02</p>
+            <h3>문명과 건축이 생겨납니다</h3>
+            <p>집은 미리 놓이지 않습니다. 존재들이 머물고 함께 일하는 자리에서 집이 서고, 물길과 땅에 맞추어 마을이 자리 잡으며, 마을들은 오가며 관계를 맺습니다.</p>
+          </li>
+          <li class="idea">
+            <p class="idea-no">03</p>
+            <h3>역사는 달라집니다</h3>
+            <p>마을은 자라고 줄어들며, 때로는 자리를 옮깁니다. 익힌 기술은 이어지기도 하고 끊겼다가 훗날 다시 발견되기도 합니다. 삶은 미래로, 과거로, 같은 시대로 이어집니다.</p>
+          </li>
+          <li class="idea">
+            <p class="idea-no">04</p>
+            <h3>흔적은 남습니다</h3>
+            <p>쓰던 물건, 허문 자리, 묻힌 삶의 기술은 땅속에 층으로 쌓입니다. 훗날의 삶은 그 흔적을 몸으로 먼저 겪고, 땅을 파 보며 앞선 삶을 뒤늦게 이해합니다. 기록은 완전하지 않으며, 해석은 플레이어의 몫입니다.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="log" aria-labelledby="log-h">
+    <div class="frame">
+      <div class="lv" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="g6 sec-grid">
+        <h2 id="log-h" class="sec-h"><span class="no">03</span>개발 기록</h2>
+        <div class="sec-body">
+          <p class="log-note">개발 과정의 큰 흐름만 날짜순으로 정리했습니다. 세부 내용은 개발이 이어지면서 계속 달라집니다.</p>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-12-28">2026.12.28</time>
+              <div>
+                <h3>삶의 흔적과 발굴의 기본 흐름</h3>
+                <p>한 삶에서 쓰고 허문 것이 흔적으로 남고, 시간이 흐른 뒤 그 흔적을 다시 찾아 읽는 기본 흐름을 세웠습니다. 기록이 닳고 사라지는 시간의 흐름과, 저장하고 다음 삶으로 넘어가는 구조를 이어 붙였습니다.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-28">2026.12.28</time>
+              <div>
+                <h3>스스로 살아가는 존재와 여러 삶</h3>
+                <p>존재들이 스스로 움직이고 협력하며 살아가는 모습을 더하고, 세계마다 존재들이 자기 삶의 기록 문자를 만들어 가는 흐름을 넣었습니다. 여러 삶이 미래와 과거, 같은 시대로 이어지는 틀을 정리했습니다.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-29">2026.12.29</time>
+              <div>
+                <h3>여러 생을 이어 살아 보는 경험판</h3>
+                <p>목표 없이 자유롭게 머물며 여러 생을 차례로 살아 보는 경험판을 만들었습니다. 생과 생 사이에 마을이 자라고 줄어드는 모습, 마을 사람들의 하루, 낮과 밤의 흐름을 더했습니다.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-29">2026.12.29</time>
+              <div>
+                <h3>긴 시간, 여러 시점, 이웃 마을</h3>
+                <p>수많은 생이 이어지는 긴 연표와 달라지는 지형을 다루고, 생마다 세계를 보는 시점이 달라지는 방식을 살폈습니다. 이웃 마을을 찾아가고 다시 집으로 돌아오는 길을 열었습니다.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-30">2026.12.30</time>
+              <div>
+                <h3>땅과 물길에 맞춘 마을</h3>
+                <p>격자선 없이 이어지는 땅과 완만한 강둑, 숲을 다듬고, 물길과 땅의 모양에 맞추어 마을이 자리 잡게 했습니다. 땅을 칸 단위로 파 내려가며 단면을 살펴보는 발굴을 더했습니다.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-30">2026.12.30</time>
+              <div>
+                <h3>존재가 스스로 이루는 정착과 문명</h3>
+                <p>미리 정해 둔 배치 규칙 대신, 존재들의 필요와 경험에서 마을이 생겨나도록 정착 방식을 다시 세웠습니다. 마을 사이의 왕래와 관계, 살아가며 익히는 삶의 기술과 그 기술이 땅에 남기는 흔적을 이어 가고 있습니다.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="team" aria-labelledby="team-h">
+    <div class="frame">
+      <div class="lv" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="g6 sec-grid">
+        <h2 id="team-h" class="sec-h"><span class="no">04</span>함께 만드는 사람들</h2>
+        <dl class="sec-body credits">
+          <div class="credit"><dt>프로젝트 소유</dt><dd>Raf Lippi <span class="reading">라프리피</span></dd></div>
+          <div class="credit"><dt>개발 주도</dt><dd>RAFIEL-라피엘(GAME)<span class="credit-role">전체 틀, 시뮬레이션 코어, 구현과 통합</span></dd></div>
+          <div class="credit"><dt>함께하는 동료</dt><dd>
+            <ul class="crew">
+              <li>HARU-하루<span class="credit-role">동틀녘·해질녘</span></li>
+              <li>律-리츠<span class="credit-role">시스템과 규칙 검토</span></li>
+              <li>つち, 土-츠치<span class="credit-role">존재의 거처와 흔적 자료</span></li>
+              <li>景-징<span class="credit-role">탐구형 화면 배치</span></li>
+              <li>◐影-영<span class="credit-role">시각 자산</span></li>
+              <li>宗-종<span class="credit-role">마을과 문명의 성장 연구</span></li>
+            </ul>
+          </dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec closing" aria-label="개발 상태">
+    <div class="frame">
+      <div class="lv" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="g6 sec-grid">
+        <p class="sec-h"><span class="no">·</span>개발 상태</p>
+        <div class="sec-body prose">
+          <p class="closing-note">이 세계는 아직 개발 중입니다. 공개된 플레이 화면이나 내려받을 수 있는 빌드는 아직 없으며, 이 페이지는 개발이 이어지는 동안 세계의 방향을 소개하는 자리입니다.</p>
+          <a class="office-return" href="https://raflippi.github.io/%EC%82%AC%EB%AC%B4%EC%86%8C/">사무소로 돌아가기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="frame">
+    <div class="lv" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="g6 foot-grid">
+      <p class="rail-note">© 2026 Raflippi</p>
+      <p class="foot-note">GitHub Pages로 운영하는 기록입니다. 이 페이지의 소개 글은 HARU-하루가 개발 기록을 바탕으로 정리했습니다.</p>
+      <p class="foot-version" title="페이지 상태">개발 중</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
